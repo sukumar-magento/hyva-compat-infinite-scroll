@@ -24,8 +24,7 @@
     ],
     "support": {
         "email": "sukumargorai@gmail.com",
-        "issues": "https://github.com/sukumar-magento/hyva-compat-infinite-scroll/issues",
-        "source": "https://github.com/sukumar-magento/hyva-compat-infinite-scroll"
+        "docs": "https://magentoexpert.co.in/extensions/infinite-scroll.html"
     },
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
