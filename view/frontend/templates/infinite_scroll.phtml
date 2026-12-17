@@ -278,11 +278,32 @@ $runInlineScripts = $hyvaCsp->getScriptSrcPolicy()->isInlineAllowed();
                 });
 
                 this.currentPage = pageNum;
+                this.updateAmount();
                 if (!isBackfill) {
                     this.autoLoadCount++;
                     window.history.replaceState({ page: pageNum }, '', this.buildUrl(pageNum));
                     this.updateDotNav();
                     this.updateUI();
+                }
+            },
+
+            updateAmount() {
+                // "Items 1-12 of 13" -> "Items 1-13 of 13": count every product now on the page
+                const loaded = this.getItems(this.getList()).length;
+                document.querySelectorAll('.toolbar-amount').forEach(amount => {
+                    const numbers = amount.querySelectorAll('.toolbar-number');
+                    if (numbers.length === 3) {
+                        numbers[0].textContent = this.formatNumber(1);
+                        numbers[1].textContent = this.formatNumber(loaded);
+                    }
+                });
+            },
+
+            formatNumber(value) {
+                try {
+                    return value.toLocaleString(document.documentElement.lang || undefined);
+                } catch (e) {
+                    return String(value);
                 }
             },
 

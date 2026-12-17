@@ -40,6 +40,7 @@ Everything configured under **Stores → Configuration → Magento Expert → In
 - "Load More" text and end-of-catalog message
 - Dot navigation with its size, border and colours
 - The address bar follows the page being viewed, and opening a `?p=N` link loads pages 1 to N
+- The "Items 1-12 of 13" count updates as more products load
 - Category pages, quick search and advanced search results
 - Works with Hyvä's Content Security Policy (strict CSP) mode
 
