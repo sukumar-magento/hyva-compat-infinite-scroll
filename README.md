@@ -1,6 +1,6 @@
 # Mage2Expert Infinite Scroll – Hyvä Compatibility
 
-Makes [Mage2Expert Infinite Scroll](https://magentoexpert.co.in) work on stores that use the
+Makes [Mage2Expert Infinite Scroll](https://magentoexpert.co.in/extensions/infinite-scroll.html) work on stores that use the
 [Hyvä Theme](https://www.hyva.io/).
 
 The base module stays responsible for all features and admin settings. This module only replaces its
@@ -10,7 +10,7 @@ RequireJS is loaded on Hyvä pages.
 ## Requirements
 
 - Magento Open Source / Adobe Commerce 2.4.4 or later, PHP 8.1 – 8.5
-- [Mage2Expert Infinite Scroll](https://magentoexpert.co.in) (`mage2expert/module-infinite-scroll`) 1.x
+- [Mage2Expert Infinite Scroll](https://magentoexpert.co.in/extensions/infinite-scroll.html) (`mage2expert/module-infinite-scroll`) 1.x
 - Hyvä Theme with `hyva-themes/magento2-compat-module-fallback`
 
 ## Installation
