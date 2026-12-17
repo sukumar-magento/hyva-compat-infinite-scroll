@@ -33,7 +33,7 @@ In production mode, finish with `bin/magento setup:static-content:deploy` and `b
 
 ## What it supports on Hyvä
 
-Everything configured under **Stores → Configuration → Mage2Expert → Infinite Scroll**:
+Everything configured under **Stores → Configuration → Magento Expert → Infinite Scroll**:
 
 - Scroll modes: Auto, Manual ("Load More" button), Auto then Manual, Auto every X pages
 - Loading delay, loader icon (spinner, ring, dots, bar) and loader colour
